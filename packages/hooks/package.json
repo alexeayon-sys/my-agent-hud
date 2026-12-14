@@ -1,0 +1,11 @@
+{
+  "name": "@my-agent-hud/hooks",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "install-hooks": "node src/install-hooks.mjs --apply --target all",
+    "uninstall-hooks": "node src/install-hooks.mjs --uninstall --target all",
+    "dry-run": "node src/install-hooks.mjs --dry-run --target all"
+  }
+}

@@ -1,0 +1,27 @@
+node_modules/
+dist/
+build/
+.vite/
+.venv/
+__pycache__/
+*.pyc
+*.log
+.env
+.env.*
+*.session
+*.session-journal
+.DS_Store
+Thumbs.db
+# Local sessions, credentials and machine-specific handoffs
+.my-agent-hud/
+*.sqlite*
+*.db
+*.jsonl
+*.pem
+*.key
+*.bak
+*.tmp
+config.json
+relay.json
+PROJECT_STATE.md
+AGENTS.md

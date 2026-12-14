@@ -1,0 +1,43 @@
+{
+  "name": "@agent-hud/hud",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc -p ."
+  },
+  "exports": {
+    "./BotMark": "./src/BotMark.tsx",
+    "./HUDArtwork": "./src/HUDArtwork.tsx",
+    "./HUDGlow": "./src/HUDGlow.tsx",
+    "./HUDScene": "./src/HUDScene.tsx",
+    "./GuideDock": "./src/GuideDock.tsx",
+    "./HoverPanel": "./src/HoverPanel.tsx",
+    "./PanelContext": "./src/PanelContext.tsx",
+    "./bots/mark-director": "./src/bots/mark-director.ts",
+    "./geometry": "./src/geometry.ts",
+    "./ground": "./src/ground.tsx",
+    "./model": "./src/model.ts",
+    "./panel/added-sections": "./src/panel/added-sections.ts",
+    "./panel/quota-groups": "./src/panel/quota-groups.ts",
+    "./usage-meter/arcs": "./src/usage-meter/arcs.ts",
+    "./usage-meter/mark-usage": "./src/usage-meter/mark-usage.tsx"
+  },
+  "peerDependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "dependencies": {
+    "@agent-hud/protocol": "*",
+    "@agent-hud/ui": "*",
+    "lucide-react": "^0.475.0",
+    "motion": "^12.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.7.3",
+    "vite": "^6.0.0"
+  }
+}

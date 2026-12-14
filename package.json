@@ -1,0 +1,33 @@
+{
+  "name": "my-agent-hud",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Self-hosted session dashboard and desktop HUD for Codex and Antigravity",
+  "workspaces": [
+    "packages/shared",
+    "packages/server",
+    "packages/web",
+    "packages/desktop",
+    "packages/hooks",
+    "packages/relay",
+    "packages/vendor/agent-hud/*"
+  ],
+  "scripts": {
+    "dev:server": "npm --workspace packages/server run dev",
+    "dev:web": "npm --workspace packages/web run dev",
+    "build:shared": "npm --workspace packages/shared run build",
+    "build:server": "npm --workspace packages/server run build",
+    "build:web": "npm --workspace packages/web run build",
+    "build": "npm run build:shared && npm run build:server && npm run build:web",
+    "test": "npm --workspace packages/server test",
+    "start": "npm --workspace packages/server run start",
+    "desktop": "npm --workspace packages/desktop run start",
+    "hooks:install": "node packages/hooks/src/install-hooks.mjs --apply --target all",
+    "hooks:uninstall": "node packages/hooks/src/install-hooks.mjs --uninstall --target all",
+    "check": "npm run build && npm --workspace packages/relay run build && npm test && npm --workspace packages/relay test && node --check packages/desktop/src/main.cjs && node --check packages/hooks/src/hud-hook.mjs && node --check packages/hooks/src/install-hooks.mjs"
+  },
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=24"
+  }
+}
